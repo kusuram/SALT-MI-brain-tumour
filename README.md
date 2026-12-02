@@ -1,6 +1,6 @@
-# SALT-MI: A Systematic Evaluation Framework for Saliency-Based Explainability in Brain Tumour MRI Classification
+# SALT-MI: A Systematic Framework for Evaluating Reliability and Stability of Saliency-Based Explanations in Brain Tumour MRI Classification
 
-Code for the paper *"SALT-MI: A Systematic Evaluation Framework for Saliency-Based Explainability in Brain Tumour MRI Classification"* .
+Code for the paper *"SALT-MI: A Systematic Framework for Evaluating Reliability and Stability of Saliency-Based Explanations in Brain Tumour MRI Classification"* .
 
 Every number, table and figure in the paper is produced by the scripts below. All datasets are public and are downloaded automatically.
 
